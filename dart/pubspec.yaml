@@ -1,0 +1,16 @@
+name: apiverve_websitereadability
+description: "Website Readability analyzes live web pages to score their reading difficulty and educational grade level. It returns Flesch Reading Ease, Flesch-Kincaid grade level, word count, sentence count, and estimated reading time."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/websitereadability?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/websitereadability-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
